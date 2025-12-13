@@ -3,6 +3,7 @@ package arrays;
 import java.util.Scanner;
 
 public class CountOccurrences {
+    //add in github
 //    You are given a sorted array containing N integers and a number k, you have to find the occurrences of k in the given array.
     public static int countOccurrences(int[] arr, int k) {
         int left = findLeft(arr, k);
